@@ -1,0 +1,47 @@
+[
+  {
+    "label": "লেখকগণ",
+    "url": "/authors",
+    "children's": false
+  },
+  {
+    "label": "প্রকাশনী",
+    "url": "/publishers",
+    "children's": false
+  },
+  {
+    "label": "ইসলামি বই",
+    "url": "/islamic-books",
+    "children's": false
+  },
+  {
+    "label": "বইমেলা ২০২১",
+    "url": "/book-fair-2021",
+    "children's": false
+  },
+  {
+    "label": "গাইডবই",
+    "url": "/guide-books",
+    "children's": true
+  },
+  {
+    "label": "ক্যারিয়ার বই",
+    "url": "/career-books",
+    "children's": false
+  },
+  {
+    "label": "স্টেশনারি",
+    "url": "/stationery",
+    "children's": true
+  },
+  {
+    "label": "ডেইলি কুইজ",
+    "url": "/daily-quiz",
+    "children's": true
+  },
+  {
+    "label": "পাঠক সমাবেশ",
+    "url": "/reader-community",
+    "children's": false
+  }
+]
